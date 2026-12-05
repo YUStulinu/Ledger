@@ -1,6 +1,6 @@
 # Ledger
 
-> **Use it from your AI agent.** The [Personal Finance from Any Bank Statement](https://agensi.io/skills/personal-finance-from-any-bank-statement) skill on Agensi teaches Claude Code, Codex, Cursor and other agents to run it for you.
+> **Use it from your AI agent.** The [Personal Finance from Any Bank Statement](https://agensi.io/skills/personal-finance-from-any-bank-statement) skill on Agensi teaches Claude Code, Codex, Cursor and other agents to run it for you. Also on [Payhip](https://payhip.com/b/Az7iL) and [Gumroad](https://iustinprodan.gumroad.com/l/iumsn).
 
 Your personal accountant, running on your own machine. Ledger reads the statements you download from
 **any bank**: CSV exports (Wise, Monzo, N26, Chase and the rest), **camt.053** XML (most European
