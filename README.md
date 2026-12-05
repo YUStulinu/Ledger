@@ -1,5 +1,7 @@
 # Ledger
 
+> **Use it from your AI agent.** The [Personal Finance from Any Bank Statement](https://agensi.io/skills/personal-finance-from-any-bank-statement) skill on Agensi teaches Claude Code, Codex, Cursor and other agents to run it for you.
+
 Your personal accountant, running on your own machine. Ledger reads the statements you download from
 **any bank**: CSV exports (Wise, Monzo, N26, Chase and the rest), **camt.053** XML (most European
 banks) and **OFX/QFX** (US and Canadian banks, Quicken), with built-in readers for Banca
@@ -68,12 +70,12 @@ common flags: --db data/ledger.duckdb   --no-llm   --json
 ### From an AI agent (Claude Code, Codex, Cursor)
 
 The skill that teaches an agent to use Ledger is on
-[Agensi](https://agensi.io/skills/personal-finance-from-romanian-bank-statements). Sample statements
+[Agensi](https://agensi.io/skills/personal-finance-from-any-bank-statement). Sample statements
 from banks around the world are in [testdata/international](testdata/international).
 
 
 An agent can do the language model's two jobs itself, so it needs neither the 4.7 GB model nor
-llama.cpp. The [Ledger skill on Agensi](https://agensi.io/skills/personal-finance-from-romanian-bank-statements)
+llama.cpp. The [Ledger skill on Agensi](https://agensi.io/skills/personal-finance-from-any-bank-statement)
 works this way:
 
 1. `ledger import <files> --no-llm` reads and checks the statements. Rules sort what the statements
