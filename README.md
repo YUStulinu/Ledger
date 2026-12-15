@@ -1,8 +1,8 @@
 # Ledger
 
-> **Use it from your AI agent.** The [Bank Statement Analyzer: Spending, Budget & Subscriptions](https://agensi.io/skills/bank-statement-analyzer-spending-budget-subscriptions) skill on Agensi teaches Claude Code, Codex, Cursor and other agents to run it for you. Also on [Payhip](https://payhip.com/b/Az7iL) and [Gumroad](https://iustinprodan.gumroad.com/l/iumsn).
+> **Use it from your AI agent.** The [Bank Statement Analyzer: Spending, Budget & Subscriptions](https://agensi.io/skills/bank-statement-analyzer-spending-budget-subscriptions) skill on Agensi teaches Claude Code, Codex, Cursor and other agents to run it for you. Also on [Payhip](https://payhip.com/b/Az7iL), [Gumroad](https://iustinprodan.gumroad.com/l/iumsn) and [AgentAlley](https://agentalley.io/item/?slug=ledger-personal-finance-from-your-bank-statements).
 
-> **Try it free first.** [Ledger Lite](https://agensi.io/skills/free-bank-statement-budget-spending-by-category) is a free, instructions-only version: paste your input and your agent does the core job, nothing to install. Also on [Payhip](https://payhip.com/b/4i5TL) and [Gumroad](https://iustinprodan.gumroad.com/l/ledger-lite).
+> **Try it free first.** [Ledger Lite](https://agensi.io/skills/free-bank-statement-budget-spending-by-category) is a free, instructions-only version: paste your input and your agent does the core job, nothing to install. Also on [Payhip](https://payhip.com/b/4i5TL), [Gumroad](https://iustinprodan.gumroad.com/l/ledger-lite) and [AgentAlley](https://agentalley.io/item/?slug=ledger-lite-free-spending-by-category).
 
 Your personal accountant, running on your own machine. Ledger reads the statements you download from
 **any bank**: CSV exports (Wise, Monzo, N26, Chase and the rest), **camt.053** XML (most European
