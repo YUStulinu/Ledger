@@ -74,6 +74,9 @@ common flags: --db data/ledger.duckdb   --no-llm   --json
 The skill that teaches an agent to use Ledger is on
 [Agensi](https://agensi.io/skills/bank-statement-analyzer-spending-budget-subscriptions). Sample statements
 from banks around the world are in [testdata/international](testdata/international).
+The skill carries its own copy of Ledger (one Python file, standard library only), which also writes
+an HTML report with charts and checks a monthly budget: `ledger budget limits.json` gives, per
+category, the limit, what was spent, what is left and whether it is over or near the limit.
 
 
 An agent can do the language model's two jobs itself, so it needs neither the 4.7 GB model nor
