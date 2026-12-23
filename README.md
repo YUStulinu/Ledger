@@ -396,3 +396,7 @@ That folder is ignored by git.
 ## License
 
 MIT
+
+---
+
+[Commit history](https://github.com/YUStulinu/Ledger/commits/main/) · [Contributors](https://github.com/YUStulinu/Ledger/graphs/contributors)
