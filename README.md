@@ -1,6 +1,6 @@
 # Ledger
 
-> **Use it from your AI agent.** The [Bank Statement Analyzer: Spending, Budget & Subscriptions](https://agensi.io/skills/bank-statement-analyzer-spending-budget-subscriptions) skill on Agensi teaches Claude Code, Codex, Cursor and other agents to run it for you. Also on [Payhip](https://payhip.com/b/Az7iL), [Gumroad](https://iustinprodan.gumroad.com/l/iumsn) and [AgentAlley](https://agentalley.io/item/?slug=ledger-personal-finance-from-your-bank-statements).
+> **Use it from your AI agent.** The [Bank Statement Analyzer & Budget Tracker: Personal Finance](https://agensi.io/skills/bank-statement-analyzer-budget-tracker-personal-finance) skill on Agensi teaches Claude Code, Codex, Cursor and other agents to run it for you. Also on [Payhip](https://payhip.com/b/Az7iL), [Gumroad](https://iustinprodan.gumroad.com/l/iumsn) and [AgentAlley](https://agentalley.io/item/?slug=ledger-personal-finance-from-your-bank-statements).
 
 > **Try it free first.** [Ledger Lite](https://agensi.io/skills/free-bank-statement-budget-spending-by-category) is a free, instructions-only version: paste your input and your agent does the core job, nothing to install. Also on [Payhip](https://payhip.com/b/4i5TL), [Gumroad](https://iustinprodan.gumroad.com/l/ledger-lite) and [AgentAlley](https://agentalley.io/item/?slug=ledger-lite-free-spending-by-category).
 
@@ -72,7 +72,7 @@ common flags: --db data/ledger.duckdb   --no-llm   --json
 ### From an AI agent (Claude Code, Codex, Cursor)
 
 The skill that teaches an agent to use Ledger is on
-[Agensi](https://agensi.io/skills/bank-statement-analyzer-spending-budget-subscriptions). Sample statements
+[Agensi](https://agensi.io/skills/bank-statement-analyzer-budget-tracker-personal-finance). Sample statements
 from banks around the world are in [testdata/international](testdata/international).
 The skill carries its own copy of Ledger (Python, standard library only), so it also works without this
 app. It does more than the commands above:
@@ -85,7 +85,7 @@ app. It does more than the commands above:
 
 
 An agent can do the language model's two jobs itself, so it needs neither the 4.7 GB model nor
-llama.cpp. The [Ledger skill on Agensi](https://agensi.io/skills/bank-statement-analyzer-spending-budget-subscriptions)
+llama.cpp. The [Ledger skill on Agensi](https://agensi.io/skills/bank-statement-analyzer-budget-tracker-personal-finance)
 works this way:
 
 1. `ledger import <files> --no-llm` reads and checks the statements. Rules sort what the statements
